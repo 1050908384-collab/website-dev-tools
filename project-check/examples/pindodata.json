@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "project_id": "pindodata",
+  "project_root": "D:\\我的项目\\W_projection_collections\\拼豆",
+  "configuration_state": "reviewed-local-example",
+  "check": {
+    "python": "D:\\python3.12.7\\python.exe",
+    "groups": {
+      "frontend-tags": [
+        {
+          "name": "tag-name-contract",
+          "argv": [
+            "node",
+            "--test",
+            "tests/tag-names.test.mjs"
+          ],
+          "cwd": "."
+        }
+      ],
+      "build": [
+        {
+          "name": "vite-build",
+          "argv": [
+            "npm",
+            "run",
+            "build"
+          ],
+          "cwd": "."
+        }
+      ]
+    },
+    "browser": {
+      "base_url": null,
+      "paths": [
+        "/"
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "expected_text": [],
+      "steps": []
+    }
+  },
+  "package": {
+    "include": [
+      "src",
+      "public",
+      "index.html",
+      "package.json",
+      "package-lock.json",
+      "vite.config.js"
+    ],
+    "exclude": [
+      "**/*.log"
+    ],
+    "artifacts": [
+      "dist"
+    ],
+    "required_check_groups": [
+      "frontend-tags",
+      "build"
+    ],
+    "format": "generic",
+    "target": "not-yet-qualified"
+  },
+  "deploy": {
+    "adapter": null,
+    "ssh_host": null,
+    "remote_root": null,
+    "health": []
+  },
+  "setup_notes": [
+    "本机真实路径示例。服务器配置未启用；不要据此发布。",
+    "后端交付需补 backend/deploy/wheels 与实际 Linux 检查，遵循 docs/DEPLOY.md 最新规则。"
+  ]
+}

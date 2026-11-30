@@ -1,0 +1,6 @@
+interface:
+  display_name: "发布候选与打包"
+  short_description: "从明确基线准备独立候选，核对检查证据并生成带摘要的发布包。"
+  default_prompt: "使用 $release-package 准备当前项目的发布候选。"
+policy:
+  allow_implicit_invocation: true

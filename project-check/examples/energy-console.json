@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "project_id": "energy-console",
+  "project_root": "D:\\我的项目\\W_projection_collections\\储能快充桩",
+  "configuration_state": "reviewed-local-example",
+  "check": {
+    "python": "D:\\python3.12.7\\python.exe",
+    "groups": {
+      "frontend-build": [
+        {
+          "name": "typecheck-and-build",
+          "argv": [
+            "npm",
+            "run",
+            "build"
+          ],
+          "cwd": "frontend",
+          "timeout_seconds": 900
+        }
+      ]
+    },
+    "browser": {
+      "base_url": null,
+      "paths": [
+        "/"
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "expected_text": [],
+      "steps": []
+    }
+  },
+  "package": {
+    "include": [
+      "frontend/src",
+      "frontend/public",
+      "frontend/index.html",
+      "frontend/package.json",
+      "frontend/package-lock.json",
+      "frontend/tsconfig.json",
+      "frontend/vite.config.js"
+    ],
+    "exclude": [
+      "**/*.log"
+    ],
+    "artifacts": [
+      "frontend/dist"
+    ],
+    "required_check_groups": [
+      "frontend-build"
+    ],
+    "format": "generic",
+    "target": "not-yet-qualified"
+  },
+  "deploy": {
+    "adapter": null,
+    "ssh_host": null,
+    "remote_root": null,
+    "health": []
+  },
+  "setup_notes": [
+    "已核对 package.json：构建包含 vue-tsc。第一次执行需检查依赖环境；服务端部署方式尚未接入。"
+  ]
+}

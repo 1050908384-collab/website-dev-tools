@@ -1,0 +1,13 @@
+{
+  "recorded_on": "2026-11-30",
+  "repository": "https://github.com/IntMainJhy/Vibe-SSH",
+  "tag": "v0.2.0-beta.1",
+  "tag_object": "3c382f312cbd2de7e616c86c100cc62db6009d13",
+  "source_commit": "5044543d307c0d49ec22090140850c39df1e1f43",
+  "license_in_checkout": "MIT",
+  "original_copyright": "Copyright (c) 2026 IntMainJhy and Vibe-SSH contributors",
+  "local_branch": "windows-port",
+  "upstream_remote": "upstream",
+  "implementation_status": "planning_only",
+  "note": "The tag is annotated: its tag-object ID differs from the commit containing the source. This checkout is based on the historical MIT release. The current main branch has different license terms and must be reviewed separately before importing changes."
+}

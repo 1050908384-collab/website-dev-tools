@@ -1,0 +1,6 @@
+interface:
+  display_name: "项目验证"
+  short_description: "运行适用的测试、构建和 ego 页面验收，并保存来源与产物证据。"
+  default_prompt: "使用 $project-check 检查当前项目的改动并汇总验证结果。"
+policy:
+  allow_implicit_invocation: true

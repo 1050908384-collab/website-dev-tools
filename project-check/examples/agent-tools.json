@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "project_id": "agent-tools",
+  "project_root": "D:\\我的项目\\W_projection_collections\\拼豆工单agent-tool",
+  "configuration_state": "reviewed-local-example",
+  "check": {
+    "python": "D:\\python3.12.7\\python.exe",
+    "groups": {
+      "node-tests": [
+        {
+          "name": "node-tests",
+          "argv": [
+            "npm",
+            "test"
+          ],
+          "cwd": ".",
+          "timeout_seconds": 120
+        }
+      ]
+    },
+    "browser": {
+      "base_url": null,
+      "paths": [
+        "/"
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "expected_text": [],
+      "steps": []
+    }
+  },
+  "package": {
+    "include": [
+      "src",
+      "test",
+      "package.json",
+      "package-lock.json",
+      "README.md"
+    ],
+    "exclude": [
+      "**/*.log"
+    ],
+    "artifacts": [],
+    "required_check_groups": [
+      "node-tests"
+    ],
+    "format": "generic",
+    "target": "not-yet-qualified"
+  },
+  "deploy": {
+    "adapter": null,
+    "ssh_host": null,
+    "remote_root": null,
+    "health": []
+  },
+  "setup_notes": [
+    "本机 CLI/MCP 工具，只验证本地测试。不会执行 doctor、创建个人令牌或调用真实业务接口。"
+  ]
+}

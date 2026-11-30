@@ -1,0 +1,6 @@
+interface:
+  display_name: "服务器发布与验收"
+  short_description: "通过 OpenSSH 预检和部署已验证产物，核对线上版本与资源。"
+  default_prompt: "使用 $server-deploy 检查项目发布配置与线上状态。"
+policy:
+  allow_implicit_invocation: true

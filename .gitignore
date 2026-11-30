@@ -1,0 +1,46 @@
+# Local runs, evidence, candidates, packages and setup backups
+**/runs/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Dependencies, builds and private task directories
+**/node_modules/
+**/.venv/
+**/venv/
+**/.toolchains/
+**/target/
+**/.delivery/
+**/work/
+**/.vibe-ssh/
+**/dist/
+**/build/
+
+# Credentials and local databases
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+auth.json
+credentials.json
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.db
+*.dump
+*.log
+
+# System/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep the original nested checkout local; source files are versioned as a snapshot
+**/.git

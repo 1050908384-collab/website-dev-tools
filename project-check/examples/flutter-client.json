@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "project_id": "flutter-client",
+  "project_root": "D:\\我的项目\\W_projection_collections\\拼豆APP\\mobile-app",
+  "configuration_state": "reviewed-local-example",
+  "check": {
+    "python": "D:\\python3.12.7\\python.exe",
+    "groups": {
+      "analyze": [
+        {
+          "name": "flutter-analyze",
+          "argv": [
+            "flutter",
+            "analyze",
+            "lib",
+            "test",
+            "integration_test"
+          ],
+          "cwd": ".",
+          "timeout_seconds": 900
+        }
+      ],
+      "architecture": [
+        {
+          "name": "architecture",
+          "argv": [
+            "{python}",
+            "tool/check_import_direction.py"
+          ],
+          "cwd": "."
+        }
+      ]
+    },
+    "browser": {
+      "base_url": null,
+      "paths": [
+        "/"
+      ],
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 1000
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "expected_text": [],
+      "steps": []
+    }
+  },
+  "package": {
+    "include": [
+      "lib",
+      "test",
+      "integration_test",
+      "tool",
+      "pubspec.yaml",
+      "pubspec.lock",
+      "analysis_options.yaml",
+      "l10n.yaml",
+      "assets",
+      "native",
+      "shaders",
+      "android",
+      "ios",
+      "web"
+    ],
+    "exclude": [
+      "**/*.log"
+    ],
+    "artifacts": [],
+    "required_check_groups": [
+      "analyze",
+      "architecture"
+    ],
+    "format": "generic",
+    "target": "not-yet-qualified"
+  },
+  "deploy": {
+    "adapter": null,
+    "ssh_host": null,
+    "remote_root": null,
+    "health": []
+  },
+  "setup_notes": [
+    "必须先读仓库 AGENTS.md 和专用 verify-change/android-release skill。",
+    "仅分析/架构检查样例；正式 APK 必须使用该项目 tool/build_android_release.py，签名/上传/发行适配未启用。"
+  ]
+}
